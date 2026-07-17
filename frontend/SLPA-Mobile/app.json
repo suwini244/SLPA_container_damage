@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "SLPA Container Damage Detection",
+    "slug": "slpa-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#00AFEF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.slpa.containerdamage",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow camera access to capture container images for damage detection",
+        "NSPhotoLibraryUsageDescription": "Allow access to photo library to select container images for damage analysis",
+        "NSPhotoLibraryAddUsageDescription": "Allow saving damage detection results to photo library"
+      }
+    },
+    "android": {
+      "package": "com.slpa.containerdamage",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#00AFEF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera for container damage detection"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos for damage analysis"
+        }
+      ]
+    ]
+  }
+}
